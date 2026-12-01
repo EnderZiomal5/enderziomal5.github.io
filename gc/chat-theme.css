@@ -1,0 +1,49 @@
+@import url('https://googleapis.com');
+
+body {
+    background-color: #100817;
+    color: #ffffff;
+    font-family: 'Lexend', sans-serif;
+}
+
+/* Message bubbles */
+.msgWrapper {
+    background-color: #21112d;
+    border: 1px solid #54245f;
+    border-radius: 12px;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+}
+
+/* Usernames */
+.senderInfo {
+    color: #ff70d7;
+    font-weight: 700;
+}
+
+/* Message text */
+.msgBody {
+    color: #d7c9df;
+}
+
+/* Bottom typing bar & send button */
+#input {
+    background-color: #1b0d25;
+    color: #ffffff;
+    border: 1px solid #54245f;
+    border-radius: 20px;
+    font-family: 'Lexend', sans-serif;
+}
+
+#sendBtn {
+    background-color: #ff39c8;
+    color: #ffffff;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#sendBtn:hover {
+    background-color: #d91ca8;
+}
